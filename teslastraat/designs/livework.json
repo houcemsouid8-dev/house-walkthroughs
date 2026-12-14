@@ -1,0 +1,761 @@
+{
+ "v": 1,
+ "id": "livework",
+ "name": "Live & work",
+ "palette": {
+  "id": "scandi",
+  "name": "Light Scandinavian",
+  "colors": {
+   "main": "#d8d4cc",
+   "second": "#a8b5a2",
+   "accent": "#2f4858",
+   "wood": "#dcc39a",
+   "metal": "#9a9a9a",
+   "textile": "#f4f1ea",
+   "wall": "#f7f5f0",
+   "floor0": "#e3e0da",
+   "floor1": "#e0c9a0",
+   "trim": "#ffffff",
+   "kitchenFront": "#e9e6df",
+   "worktop": "#ffffff",
+   "stair": "#dcc39a"
+  }
+ },
+ "finishes": {},
+ "items": [
+  {
+   "type": "table-rect",
+   "storey": 0,
+   "x": 3,
+   "y": 7.45,
+   "rot": 0,
+   "id": "p1",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 0,
+   "parent": "p1",
+   "x": -0.4,
+   "y": 0,
+   "rot": 0,
+   "id": "p2",
+   "colors": {}
+  },
+  {
+   "type": "plant-small",
+   "storey": 0,
+   "parent": "p1",
+   "x": 0.5,
+   "y": 0.1,
+   "rot": 0,
+   "id": "p3",
+   "colors": {}
+  },
+  {
+   "type": "chair-wood",
+   "storey": 0,
+   "x": 2.45,
+   "y": 8.17,
+   "rot": 0,
+   "id": "p4",
+   "colors": {}
+  },
+  {
+   "type": "chair-wood",
+   "storey": 0,
+   "x": 2.45,
+   "y": 6.73,
+   "rot": 180,
+   "id": "p5",
+   "colors": {}
+  },
+  {
+   "type": "chair-wood",
+   "storey": 0,
+   "x": 3.55,
+   "y": 8.17,
+   "rot": 0,
+   "id": "p6",
+   "colors": {}
+  },
+  {
+   "type": "chair-wood",
+   "storey": 0,
+   "x": 3.55,
+   "y": 6.73,
+   "rot": 180,
+   "id": "p7",
+   "colors": {}
+  },
+  {
+   "type": "pendant-lantern",
+   "storey": 0,
+   "x": 3,
+   "y": 7.45,
+   "rot": 0,
+   "drop": 0.35,
+   "id": "p8",
+   "colors": {}
+  },
+  {
+   "type": "plant-tall",
+   "storey": 0,
+   "x": 4.55,
+   "y": 8.95,
+   "rot": 0,
+   "id": "p9",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 0,
+   "x": 1.09,
+   "y": 4.59,
+   "rot": 0,
+   "z": 0.94,
+   "id": "p10",
+   "colors": {}
+  },
+  {
+   "type": "desk",
+   "storey": 0,
+   "x": 0.55,
+   "y": 2.2,
+   "rot": 90,
+   "id": "p11",
+   "colors": {}
+  },
+  {
+   "type": "lamp-table",
+   "storey": 0,
+   "parent": "p11",
+   "x": -0.6,
+   "y": 0.1,
+   "rot": 0,
+   "id": "p12",
+   "colors": {}
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 0,
+   "x": 1.35,
+   "y": 2.2,
+   "rot": 270,
+   "id": "p13",
+   "colors": {}
+  },
+  {
+   "type": "rug-rect",
+   "storey": 0,
+   "x": 1.45,
+   "y": 2,
+   "rot": 90,
+   "id": "p14",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 0,
+   "y": 2.2,
+   "rot": 90,
+   "z": 1.3,
+   "size": "m",
+   "art": "meridian",
+   "id": "p15",
+   "colors": {}
+  },
+  {
+   "type": "bookcase",
+   "storey": 0,
+   "x": 0.75,
+   "y": 4.08,
+   "rot": 0,
+   "id": "p16",
+   "colors": {}
+  },
+  {
+   "type": "bookcase",
+   "storey": 0,
+   "x": 1.8,
+   "y": 4.08,
+   "rot": 0,
+   "id": "p17",
+   "colors": {}
+  },
+  {
+   "type": "shelving-open",
+   "storey": 0,
+   "x": 2.73,
+   "y": 1.5,
+   "rot": 270,
+   "id": "p18",
+   "colors": {}
+  },
+  {
+   "type": "wall-shelf",
+   "storey": 0,
+   "x": 0,
+   "y": 3.55,
+   "rot": 90,
+   "z": 1.5,
+   "id": "p19",
+   "colors": {}
+  },
+  {
+   "type": "armchair",
+   "storey": 0,
+   "x": 2.2,
+   "y": 0.75,
+   "rot": 315,
+   "id": "p20",
+   "colors": {}
+  },
+  {
+   "type": "lamp-floor",
+   "storey": 0,
+   "x": 2.65,
+   "y": 0.4,
+   "rot": 0,
+   "id": "p21",
+   "colors": {}
+  },
+  {
+   "type": "console",
+   "storey": 0,
+   "x": 3.24,
+   "y": 2.1,
+   "rot": 90,
+   "id": "p22",
+   "colors": {}
+  },
+  {
+   "type": "mirror",
+   "storey": 0,
+   "x": 3.02,
+   "y": 2.1,
+   "rot": 90,
+   "z": 1.05,
+   "id": "p23",
+   "colors": {}
+  },
+  {
+   "type": "sofa-plain",
+   "storey": 1,
+   "x": 3.61,
+   "y": 1.9,
+   "rot": 270,
+   "id": "p24",
+   "colors": {}
+  },
+  {
+   "type": "cushion",
+   "storey": 1,
+   "parent": "p24",
+   "x": -0.7,
+   "y": 0.05,
+   "rot": 0,
+   "id": "p25",
+   "colors": {}
+  },
+  {
+   "type": "coffee-round",
+   "storey": 1,
+   "x": 2.3,
+   "y": 1.9,
+   "rot": 90,
+   "id": "p26",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 1,
+   "parent": "p26",
+   "x": 0,
+   "y": 0,
+   "rot": 0,
+   "id": "p27",
+   "colors": {}
+  },
+  {
+   "type": "rug-rect",
+   "storey": 1,
+   "x": 2.1,
+   "y": 1.9,
+   "rot": 90,
+   "id": "p28",
+   "colors": {}
+  },
+  {
+   "type": "sideboard",
+   "storey": 1,
+   "x": 0.25,
+   "y": 1.9,
+   "rot": 90,
+   "id": "p29",
+   "colors": {}
+  },
+  {
+   "type": "tv",
+   "storey": 1,
+   "x": 0,
+   "y": 1.9,
+   "rot": 90,
+   "z": 1.05,
+   "id": "p30",
+   "colors": {}
+  },
+  {
+   "type": "lamp-table",
+   "storey": 1,
+   "parent": "p29",
+   "x": 0.95,
+   "y": 0,
+   "rot": 0,
+   "id": "p31",
+   "colors": {}
+  },
+  {
+   "type": "plant-small",
+   "storey": 1,
+   "parent": "p29",
+   "x": -0.9,
+   "y": 0,
+   "rot": 0,
+   "id": "p32",
+   "colors": {}
+  },
+  {
+   "type": "bookcase",
+   "storey": 1,
+   "x": 0.18,
+   "y": 3.85,
+   "rot": 90,
+   "id": "p33",
+   "colors": {}
+  },
+  {
+   "type": "table-rect",
+   "storey": 1,
+   "x": 2.4,
+   "y": 6.6,
+   "rot": 0,
+   "id": "p34",
+   "colors": {}
+  },
+  {
+   "type": "chair-wood",
+   "storey": 1,
+   "x": 1.8,
+   "y": 7.35,
+   "rot": 0,
+   "id": "p35",
+   "colors": {}
+  },
+  {
+   "type": "chair-wood",
+   "storey": 1,
+   "x": 1.8,
+   "y": 5.85,
+   "rot": 180,
+   "id": "p36",
+   "colors": {}
+  },
+  {
+   "type": "chair-wood",
+   "storey": 1,
+   "x": 3,
+   "y": 7.35,
+   "rot": 0,
+   "id": "p37",
+   "colors": {}
+  },
+  {
+   "type": "chair-wood",
+   "storey": 1,
+   "x": 3,
+   "y": 5.85,
+   "rot": 180,
+   "id": "p38",
+   "colors": {}
+  },
+  {
+   "type": "pendant-lantern",
+   "storey": 1,
+   "x": 2.4,
+   "y": 6.6,
+   "rot": 0,
+   "drop": 0.5,
+   "id": "p39",
+   "colors": {}
+  },
+  {
+   "type": "blind-roman",
+   "storey": 1,
+   "x": 1.2,
+   "y": 0,
+   "rot": 180,
+   "z": 1.75,
+   "id": "p40",
+   "colors": {}
+  },
+  {
+   "type": "blind-roman",
+   "storey": 1,
+   "x": 2.9,
+   "y": 0,
+   "rot": 180,
+   "z": 1.75,
+   "id": "p41",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 1,
+   "x": 4.11,
+   "y": 1.9,
+   "rot": 270,
+   "z": 1.25,
+   "size": "l",
+   "art": "meridian",
+   "id": "p42",
+   "colors": {}
+  },
+  {
+   "type": "pendant-cluster",
+   "storey": 1,
+   "x": 2.2,
+   "y": 2.2,
+   "rot": 0,
+   "drop": 0.2,
+   "id": "p43",
+   "colors": {}
+  },
+  {
+   "type": "armchair",
+   "storey": 1,
+   "x": 1.2,
+   "y": 5.55,
+   "rot": 45,
+   "colors": {
+    "seat": "#ecebe8"
+   },
+   "id": "p44"
+  },
+  {
+   "type": "plant-tall",
+   "storey": 1,
+   "x": 3.7,
+   "y": 0.45,
+   "rot": 0,
+   "id": "p45",
+   "colors": {}
+  },
+  {
+   "type": "desk",
+   "storey": 1,
+   "x": 2.6,
+   "y": 8.8,
+   "rot": 0,
+   "id": "p46",
+   "colors": {}
+  },
+  {
+   "type": "lamp-table",
+   "storey": 1,
+   "parent": "p46",
+   "x": -0.6,
+   "y": 0,
+   "rot": 0,
+   "id": "p47",
+   "colors": {}
+  },
+  {
+   "type": "plant-small",
+   "storey": 1,
+   "parent": "p46",
+   "x": 0.6,
+   "y": 0.1,
+   "rot": 0,
+   "id": "p48",
+   "colors": {}
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 1,
+   "x": 2.6,
+   "y": 8,
+   "rot": 180,
+   "id": "p49",
+   "colors": {}
+  },
+  {
+   "type": "shelving-open",
+   "storey": 1,
+   "x": 3.91,
+   "y": 6.4,
+   "rot": 270,
+   "id": "p50",
+   "colors": {}
+  },
+  {
+   "type": "rug-round",
+   "storey": 1,
+   "x": 2.6,
+   "y": 8.4,
+   "rot": 0,
+   "id": "p51",
+   "colors": {}
+  },
+  {
+   "type": "bed-double",
+   "storey": 2,
+   "x": 1.12,
+   "y": 1.55,
+   "rot": 90,
+   "id": "p52",
+   "colors": {}
+  },
+  {
+   "type": "bedside",
+   "storey": 2,
+   "x": 0.28,
+   "y": 0.4,
+   "rot": 90,
+   "id": "p53",
+   "colors": {}
+  },
+  {
+   "type": "lamp-table",
+   "storey": 2,
+   "parent": "p53",
+   "x": 0,
+   "y": 0,
+   "rot": 0,
+   "id": "p54",
+   "colors": {}
+  },
+  {
+   "type": "bedside",
+   "storey": 2,
+   "x": 0.28,
+   "y": 2.7,
+   "rot": 90,
+   "id": "p55",
+   "colors": {}
+  },
+  {
+   "type": "lamp-table",
+   "storey": 2,
+   "parent": "p55",
+   "x": 0,
+   "y": 0,
+   "rot": 0,
+   "id": "p56",
+   "colors": {}
+  },
+  {
+   "type": "wardrobe",
+   "storey": 2,
+   "x": 0.68,
+   "y": 3.91,
+   "rot": 0,
+   "id": "p57",
+   "colors": {}
+  },
+  {
+   "type": "wardrobe",
+   "storey": 2,
+   "x": 1.88,
+   "y": 3.91,
+   "rot": 0,
+   "id": "p58",
+   "colors": {}
+  },
+  {
+   "type": "pendant-rattan",
+   "storey": 2,
+   "x": 1.5,
+   "y": 1.6,
+   "rot": 0,
+   "drop": 0.3,
+   "id": "p59",
+   "colors": {}
+  },
+  {
+   "type": "curtain",
+   "storey": 2,
+   "x": 0.93,
+   "y": 0,
+   "rot": 180,
+   "z": 0,
+   "id": "p60",
+   "colors": {}
+  },
+  {
+   "type": "curtain",
+   "storey": 2,
+   "x": 2.53,
+   "y": 0,
+   "rot": 180,
+   "z": 0,
+   "id": "p61",
+   "colors": {}
+  },
+  {
+   "type": "rug-hide",
+   "storey": 2,
+   "x": 2.45,
+   "y": 1.4,
+   "rot": 80,
+   "id": "p62",
+   "colors": {}
+  },
+  {
+   "type": "throw",
+   "storey": 2,
+   "parent": "p52",
+   "x": 0,
+   "y": -0.7,
+   "rot": 0,
+   "id": "p63",
+   "colors": {}
+  },
+  {
+   "type": "desk",
+   "storey": 2,
+   "x": 1.75,
+   "y": 8.95,
+   "rot": 0,
+   "id": "p64",
+   "colors": {}
+  },
+  {
+   "type": "lamp-table",
+   "storey": 2,
+   "parent": "p64",
+   "x": -0.6,
+   "y": 0,
+   "rot": 0,
+   "id": "p65",
+   "colors": {}
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 2,
+   "x": 1.75,
+   "y": 8.15,
+   "rot": 180,
+   "id": "p66",
+   "colors": {}
+  },
+  {
+   "type": "bookcase",
+   "storey": 2,
+   "x": 0.22,
+   "y": 7.9,
+   "rot": 90,
+   "id": "p67",
+   "colors": {}
+  },
+  {
+   "type": "rug-rect",
+   "storey": 2,
+   "x": 1.6,
+   "y": 8,
+   "rot": 0,
+   "id": "p68",
+   "colors": {}
+  },
+  {
+   "type": "pendant-lantern",
+   "storey": 2,
+   "x": 1.5,
+   "y": 8.1,
+   "rot": 0,
+   "drop": 0.3,
+   "id": "p69",
+   "colors": {}
+  },
+  {
+   "type": "desk",
+   "storey": 2,
+   "x": 4.63,
+   "y": 1.3,
+   "rot": 270,
+   "id": "p70",
+   "colors": {}
+  },
+  {
+   "type": "lamp-table",
+   "storey": 2,
+   "parent": "p70",
+   "x": 0.6,
+   "y": 0,
+   "rot": 0,
+   "id": "p71",
+   "colors": {}
+  },
+  {
+   "type": "chair-wood",
+   "storey": 2,
+   "x": 3.88,
+   "y": 1.3,
+   "rot": 90,
+   "id": "p72",
+   "colors": {}
+  },
+  {
+   "type": "wall-shelf",
+   "storey": 2,
+   "x": 5.13,
+   "y": 1.3,
+   "rot": 270,
+   "z": 1.5,
+   "id": "p73",
+   "colors": {}
+  },
+  {
+   "type": "pendant-lantern",
+   "storey": 2,
+   "x": 4.1,
+   "y": 1.5,
+   "rot": 0,
+   "drop": 0.3,
+   "id": "p74",
+   "colors": {}
+  },
+  {
+   "type": "mirror",
+   "storey": 2,
+   "x": 2.16,
+   "y": 4.32,
+   "rot": 180,
+   "z": 1.05,
+   "id": "p75",
+   "colors": {}
+  },
+  {
+   "type": "plant-small",
+   "storey": 2,
+   "x": 3.35,
+   "y": 9.15,
+   "rot": 0,
+   "id": "p76",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 2,
+   "x": 3.08,
+   "y": 6,
+   "rot": 90,
+   "z": 1.3,
+   "size": "s",
+   "art": "low-sun",
+   "id": "p77",
+   "colors": {}
+  }
+ ]
+}

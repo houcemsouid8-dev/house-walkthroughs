@@ -1,0 +1,1529 @@
+{
+ "v": 1,
+ "id": "maximalist",
+ "name": "Maximalist",
+ "palette": {
+  "id": "bold",
+  "name": "Bold Colour",
+  "colors": {
+   "main": "#1f6f5c",
+   "second": "#e0527a",
+   "accent": "#f2b632",
+   "wood": "#b9763f",
+   "metal": "#20304a",
+   "textile": "#f3e3d3",
+   "wall": "#f6e7dc",
+   "floor0": "#d9d2c8",
+   "floor1": "#b9763f",
+   "trim": "#20304a",
+   "kitchenFront": "#1f6f5c",
+   "worktop": "#f7f3ee",
+   "stair": "#b9763f"
+  }
+ },
+ "finishes": {},
+ "items": [
+  {
+   "type": "sofa-tufted-chaise",
+   "storey": 0,
+   "x": 8.91,
+   "y": 2.02,
+   "rot": 270,
+   "id": "p1",
+   "colors": {}
+  },
+  {
+   "type": "sofa-tufted",
+   "storey": 0,
+   "x": 9.21,
+   "y": 3.72,
+   "rot": 270,
+   "id": "p2",
+   "colors": {}
+  },
+  {
+   "type": "sofa-tufted",
+   "storey": 0,
+   "x": 9.21,
+   "y": 6.12,
+   "rot": 270,
+   "id": "p3",
+   "colors": {}
+  },
+  {
+   "type": "cushion",
+   "storey": 0,
+   "parent": "p2",
+   "x": 0.8,
+   "y": 0.12,
+   "rot": 10,
+   "colors": {
+    "cover": "#b9763f"
+   },
+   "id": "p4"
+  },
+  {
+   "type": "cushion",
+   "storey": 0,
+   "parent": "p3",
+   "x": 0.5,
+   "y": 0.12,
+   "rot": -15,
+   "colors": {
+    "cover": "#2f3e55"
+   },
+   "id": "p5"
+  },
+  {
+   "type": "cushion",
+   "storey": 0,
+   "parent": "p2",
+   "x": 0.3,
+   "y": 0.14,
+   "rot": 0,
+   "colors": {
+    "cover": "#d9cdb8"
+   },
+   "id": "p6"
+  },
+  {
+   "type": "throw",
+   "storey": 0,
+   "parent": "p3",
+   "x": -0.95,
+   "y": -0.05,
+   "rot": 0,
+   "colors": {
+    "cover": "#6b4a34"
+   },
+   "id": "p7"
+  },
+  {
+   "type": "cushion",
+   "storey": 0,
+   "parent": "p3",
+   "x": -0.2,
+   "y": 0.14,
+   "rot": 0,
+   "colors": {
+    "cover": "#d9cdb8"
+   },
+   "id": "p8"
+  },
+  {
+   "type": "cushion",
+   "storey": 0,
+   "parent": "p1",
+   "x": 0,
+   "y": 0.5,
+   "rot": 0,
+   "colors": {
+    "cover": "#b9763f"
+   },
+   "id": "p9"
+  },
+  {
+   "type": "cushion",
+   "storey": 0,
+   "parent": "p2",
+   "x": -0.3,
+   "y": 0.1,
+   "rot": 0,
+   "id": "p10",
+   "colors": {}
+  },
+  {
+   "type": "cushion",
+   "storey": 0,
+   "parent": "p3",
+   "x": 0.9,
+   "y": 0.1,
+   "rot": 0,
+   "id": "p11",
+   "colors": {}
+  },
+  {
+   "type": "throw",
+   "storey": 0,
+   "parent": "p1",
+   "x": 0,
+   "y": -0.2,
+   "rot": 0,
+   "id": "p12",
+   "colors": {}
+  },
+  {
+   "type": "coffee-round",
+   "storey": 0,
+   "x": 7.95,
+   "y": 3.5,
+   "rot": 0,
+   "id": "p13",
+   "colors": {}
+  },
+  {
+   "type": "vase",
+   "storey": 0,
+   "parent": "p13",
+   "x": 0.15,
+   "y": 0.1,
+   "rot": 0,
+   "id": "p14",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 0,
+   "parent": "p13",
+   "x": -0.15,
+   "y": -0.1,
+   "rot": 0,
+   "id": "p15",
+   "colors": {}
+  },
+  {
+   "type": "candles",
+   "storey": 0,
+   "parent": "p13",
+   "x": 0,
+   "y": 0.25,
+   "rot": 0,
+   "id": "p16",
+   "colors": {}
+  },
+  {
+   "type": "rug-rect",
+   "storey": 0,
+   "x": 7.9,
+   "y": 3.6,
+   "rot": 90,
+   "id": "p17",
+   "colors": {}
+  },
+  {
+   "type": "rug-round",
+   "storey": 0,
+   "x": 7.2,
+   "y": 6.3,
+   "rot": 0,
+   "colors": {
+    "field": "#e0527a",
+    "border": "#20304a"
+   },
+   "id": "p18"
+  },
+  {
+   "type": "rug-hide",
+   "storey": 0,
+   "x": 8.3,
+   "y": 5.3,
+   "rot": 30,
+   "id": "p19",
+   "colors": {}
+  },
+  {
+   "type": "armchair",
+   "storey": 0,
+   "x": 6.7,
+   "y": 5.5,
+   "rot": 60,
+   "id": "p20",
+   "colors": {}
+  },
+  {
+   "type": "armchair",
+   "storey": 0,
+   "x": 7,
+   "y": 6.9,
+   "rot": 110,
+   "colors": {
+    "seat": "#f2b632"
+   },
+   "id": "p21"
+  },
+  {
+   "type": "pouf",
+   "storey": 0,
+   "x": 7.9,
+   "y": 6.3,
+   "rot": 0,
+   "colors": {
+    "seat": "#e0527a"
+   },
+   "id": "p22"
+  },
+  {
+   "type": "side-table",
+   "storey": 0,
+   "x": 6.35,
+   "y": 6.25,
+   "rot": 0,
+   "id": "p23",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 9.76,
+   "y": 5.3,
+   "rot": 270,
+   "z": 0.95,
+   "size": "l",
+   "art": "ember",
+   "id": "p24",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 9.76,
+   "y": 6.55,
+   "rot": 270,
+   "z": 1.25,
+   "size": "m",
+   "art": "dune",
+   "id": "p25",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 9.76,
+   "y": 7.45,
+   "rot": 270,
+   "z": 1.75,
+   "size": "s",
+   "art": "kiln",
+   "id": "p26",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 9.76,
+   "y": 7.45,
+   "rot": 270,
+   "z": 1.1,
+   "size": "s",
+   "art": "loam",
+   "id": "p27",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 9.76,
+   "y": 8.05,
+   "rot": 270,
+   "z": 1.45,
+   "size": "s",
+   "art": "orchard",
+   "id": "p28",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 9.76,
+   "y": 4.25,
+   "rot": 270,
+   "z": 1.85,
+   "size": "s",
+   "art": "low-sun",
+   "id": "p29",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 5.81,
+   "y": 1.6,
+   "rot": 90,
+   "z": 1.5,
+   "size": "s",
+   "art": "harbour",
+   "id": "p30",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 5.81,
+   "y": 4,
+   "rot": 90,
+   "z": 1.75,
+   "size": "s",
+   "art": "field-notes",
+   "id": "p31",
+   "colors": {}
+  },
+  {
+   "type": "blind-roman",
+   "storey": 0,
+   "x": 7.33,
+   "y": 1.07,
+   "rot": 180,
+   "z": 1.6,
+   "id": "p32",
+   "colors": {}
+  },
+  {
+   "type": "blind-roman",
+   "storey": 0,
+   "x": 8.57,
+   "y": 1.07,
+   "rot": 180,
+   "z": 1.6,
+   "id": "p33",
+   "colors": {}
+  },
+  {
+   "type": "blind-roman",
+   "storey": 0,
+   "x": 9.76,
+   "y": 3.11,
+   "rot": 270,
+   "z": 1.6,
+   "id": "p34",
+   "colors": {}
+  },
+  {
+   "type": "sideboard",
+   "storey": 0,
+   "x": 6.06,
+   "y": 3.05,
+   "rot": 90,
+   "id": "p35",
+   "colors": {}
+  },
+  {
+   "type": "tv",
+   "storey": 0,
+   "x": 5.81,
+   "y": 3.05,
+   "rot": 90,
+   "z": 1,
+   "id": "p36",
+   "colors": {}
+  },
+  {
+   "type": "lamp-table",
+   "storey": 0,
+   "parent": "p35",
+   "x": 0.95,
+   "y": 0,
+   "rot": 0,
+   "id": "p37",
+   "colors": {}
+  },
+  {
+   "type": "vase",
+   "storey": 0,
+   "parent": "p35",
+   "x": -0.9,
+   "y": 0,
+   "rot": 0,
+   "id": "p38",
+   "colors": {}
+  },
+  {
+   "type": "plant-small",
+   "storey": 0,
+   "parent": "p35",
+   "x": -0.55,
+   "y": 0.05,
+   "rot": 0,
+   "id": "p39",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 0,
+   "parent": "p35",
+   "x": 0.45,
+   "y": 0,
+   "rot": 0,
+   "id": "p40",
+   "colors": {}
+  },
+  {
+   "type": "lamp-floor",
+   "storey": 0,
+   "x": 9.46,
+   "y": 5.82,
+   "rot": 0,
+   "id": "p41",
+   "colors": {}
+  },
+  {
+   "type": "lamp-floor",
+   "storey": 0,
+   "x": 6.15,
+   "y": 1.45,
+   "rot": 0,
+   "colors": {
+    "shade": "#f2b632"
+   },
+   "id": "p42"
+  },
+  {
+   "type": "plant-tall",
+   "storey": 0,
+   "x": 6.75,
+   "y": 7.6,
+   "rot": 0,
+   "id": "p43",
+   "colors": {}
+  },
+  {
+   "type": "plant-tall",
+   "storey": 0,
+   "x": 6.25,
+   "y": 6.75,
+   "rot": 0,
+   "id": "p44",
+   "colors": {}
+  },
+  {
+   "type": "basket",
+   "storey": 0,
+   "x": 6.65,
+   "y": 8.25,
+   "rot": 0,
+   "id": "p45",
+   "colors": {}
+  },
+  {
+   "type": "basket",
+   "storey": 0,
+   "x": 7.2,
+   "y": 8.35,
+   "rot": 0,
+   "colors": {
+    "weave": "#e0527a"
+   },
+   "id": "p46"
+  },
+  {
+   "type": "console",
+   "storey": 0,
+   "x": 9.54,
+   "y": 8.45,
+   "rot": 270,
+   "id": "p47",
+   "colors": {}
+  },
+  {
+   "type": "vase-branch",
+   "storey": 0,
+   "parent": "p47",
+   "x": -0.45,
+   "y": 0,
+   "rot": 0,
+   "id": "p48",
+   "colors": {}
+  },
+  {
+   "type": "lamp-table",
+   "storey": 0,
+   "parent": "p47",
+   "x": 0.45,
+   "y": 0,
+   "rot": 0,
+   "id": "p49",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 0,
+   "parent": "p47",
+   "x": 0.05,
+   "y": 0,
+   "rot": 0,
+   "id": "p50",
+   "colors": {}
+  },
+  {
+   "type": "mirror",
+   "storey": 0,
+   "x": 9.76,
+   "y": 8.45,
+   "rot": 270,
+   "z": 0.95,
+   "id": "p51",
+   "colors": {}
+  },
+  {
+   "type": "rug-round",
+   "storey": 0,
+   "x": 9.45,
+   "y": 10.8,
+   "rot": 0,
+   "id": "p52",
+   "colors": {}
+  },
+  {
+   "type": "table-round",
+   "storey": 0,
+   "x": 9.45,
+   "y": 10.8,
+   "rot": 0,
+   "id": "p53",
+   "colors": {}
+  },
+  {
+   "type": "vase",
+   "storey": 0,
+   "parent": "p53",
+   "x": 0,
+   "y": 0,
+   "rot": 0,
+   "colors": {
+    "body": "#e0527a"
+   },
+   "id": "p54"
+  },
+  {
+   "type": "candles",
+   "storey": 0,
+   "parent": "p53",
+   "x": 0.3,
+   "y": 0.15,
+   "rot": 0,
+   "id": "p55",
+   "colors": {}
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 0,
+   "x": 9.45,
+   "y": 11.75,
+   "rot": 0,
+   "colors": {
+    "seat": "#e0527a"
+   },
+   "id": "p56"
+  },
+  {
+   "type": "chair-wood",
+   "storey": 0,
+   "x": 9.45,
+   "y": 9.85,
+   "rot": 180,
+   "id": "p57",
+   "colors": {}
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 0,
+   "x": 8.5,
+   "y": 10.8,
+   "rot": 90,
+   "colors": {
+    "seat": "#f2b632"
+   },
+   "id": "p58"
+  },
+  {
+   "type": "chair-wood",
+   "storey": 0,
+   "x": 10.4,
+   "y": 10.8,
+   "rot": 270,
+   "id": "p59",
+   "colors": {}
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 0,
+   "x": 10.13,
+   "y": 11.48,
+   "rot": 315,
+   "colors": {
+    "seat": "#1f6f5c"
+   },
+   "id": "p60"
+  },
+  {
+   "type": "chair-wood",
+   "storey": 0,
+   "x": 8.77,
+   "y": 10.12,
+   "rot": 135,
+   "id": "p61",
+   "colors": {}
+  },
+  {
+   "type": "pendant-cluster",
+   "storey": 0,
+   "x": 9.45,
+   "y": 10.8,
+   "rot": 0,
+   "drop": 0.25,
+   "id": "p62",
+   "colors": {}
+  },
+  {
+   "type": "shelving-open",
+   "storey": 0,
+   "x": 11.65,
+   "y": 10.3,
+   "rot": 270,
+   "id": "p63",
+   "colors": {}
+  },
+  {
+   "type": "vase",
+   "storey": 0,
+   "parent": "p63",
+   "x": -0.55,
+   "y": 0,
+   "rot": 0,
+   "id": "p64",
+   "colors": {}
+  },
+  {
+   "type": "plant-small",
+   "storey": 0,
+   "parent": "p63",
+   "x": -0.15,
+   "y": 0,
+   "rot": 0,
+   "id": "p65",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 0,
+   "parent": "p63",
+   "x": 0.25,
+   "y": 0,
+   "rot": 0,
+   "id": "p66",
+   "colors": {}
+  },
+  {
+   "type": "candles",
+   "storey": 0,
+   "parent": "p63",
+   "x": 0.6,
+   "y": 0,
+   "rot": 0,
+   "id": "p67",
+   "colors": {}
+  },
+  {
+   "type": "bookcase",
+   "storey": 0,
+   "x": 10.94,
+   "y": 9.43,
+   "rot": 180,
+   "id": "p68",
+   "colors": {}
+  },
+  {
+   "type": "plant-tall",
+   "storey": 0,
+   "x": 11.3,
+   "y": 12.05,
+   "rot": 0,
+   "id": "p69",
+   "colors": {}
+  },
+  {
+   "type": "plant-tall",
+   "storey": 0,
+   "x": 8.3,
+   "y": 12.1,
+   "rot": 0,
+   "id": "p70",
+   "colors": {}
+  },
+  {
+   "type": "curtain",
+   "storey": 0,
+   "x": 6.6,
+   "y": 12.61,
+   "rot": 0,
+   "z": 0,
+   "id": "p71",
+   "colors": {}
+  },
+  {
+   "type": "curtain",
+   "storey": 0,
+   "x": 10.9,
+   "y": 12.61,
+   "rot": 0,
+   "z": 0,
+   "id": "p72",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 11.85,
+   "y": 11.45,
+   "rot": 270,
+   "z": 1.3,
+   "size": "s",
+   "art": "quiet-hour",
+   "id": "p73",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 11.85,
+   "y": 9.15,
+   "rot": 270,
+   "z": 1.3,
+   "size": "s",
+   "art": "meridian",
+   "id": "p74",
+   "colors": {}
+  },
+  {
+   "type": "stool-bar",
+   "storey": 0,
+   "x": 6.62,
+   "y": 8.35,
+   "rot": 270,
+   "id": "p75",
+   "colors": {}
+  },
+  {
+   "type": "stool-bar",
+   "storey": 0,
+   "x": 6.62,
+   "y": 8.9,
+   "rot": 270,
+   "id": "p76",
+   "colors": {}
+  },
+  {
+   "type": "stool-bar",
+   "storey": 0,
+   "x": 6.62,
+   "y": 9.45,
+   "rot": 270,
+   "id": "p77",
+   "colors": {}
+  },
+  {
+   "type": "stool-bar",
+   "storey": 0,
+   "x": 6.62,
+   "y": 10,
+   "rot": 270,
+   "id": "p78",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 0,
+   "x": 5.69,
+   "y": 9.73,
+   "rot": 0,
+   "z": 0.96,
+   "colors": {
+    "body": "#e0527a"
+   },
+   "id": "p79"
+  },
+  {
+   "type": "plant-small",
+   "storey": 0,
+   "x": 5.92,
+   "y": 8.03,
+   "rot": 0,
+   "z": 1.68,
+   "id": "p80",
+   "colors": {}
+  },
+  {
+   "type": "vase",
+   "storey": 0,
+   "x": 5.34,
+   "y": 8.03,
+   "rot": 0,
+   "z": 1.68,
+   "id": "p81",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 5.51,
+   "y": 0.8,
+   "rot": 270,
+   "z": 1.75,
+   "size": "s",
+   "art": "still-noon",
+   "id": "p82",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 5.51,
+   "y": 0.8,
+   "rot": 270,
+   "z": 1.1,
+   "size": "s",
+   "art": "harbour",
+   "id": "p83",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 5.51,
+   "y": 1.4,
+   "rot": 270,
+   "z": 1.45,
+   "size": "s",
+   "art": "field-notes",
+   "id": "p84",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 5.51,
+   "y": 2,
+   "rot": 270,
+   "z": 1.75,
+   "size": "s",
+   "art": "orchard",
+   "id": "p85",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 5.51,
+   "y": 2,
+   "rot": 270,
+   "z": 1.1,
+   "size": "s",
+   "art": "low-sun",
+   "id": "p86",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 5.51,
+   "y": 2.6,
+   "rot": 270,
+   "z": 1.45,
+   "size": "s",
+   "art": "tide",
+   "id": "p87",
+   "colors": {}
+  },
+  {
+   "type": "art",
+   "storey": 0,
+   "x": 5.51,
+   "y": 3.1,
+   "rot": 270,
+   "z": 1.2,
+   "size": "s",
+   "art": "dune",
+   "id": "p88",
+   "colors": {}
+  },
+  {
+   "type": "bench",
+   "storey": 0,
+   "x": 5.26,
+   "y": 1.4,
+   "rot": 270,
+   "id": "p89",
+   "colors": {}
+  },
+  {
+   "type": "cushion",
+   "storey": 0,
+   "parent": "p89",
+   "x": -0.35,
+   "y": 0,
+   "rot": 0,
+   "id": "p90",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 0,
+   "parent": "p89",
+   "x": 0.35,
+   "y": 0,
+   "rot": 0,
+   "id": "p91",
+   "colors": {}
+  },
+  {
+   "type": "table-freeform",
+   "storey": 0,
+   "x": 1.8,
+   "y": 16.5,
+   "rot": 90,
+   "id": "p92",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 0,
+   "parent": "p92",
+   "x": -0.3,
+   "y": 0,
+   "rot": 0,
+   "id": "p93",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 0,
+   "parent": "p92",
+   "x": 0.35,
+   "y": 0.1,
+   "rot": 0,
+   "colors": {
+    "body": "#b5532f"
+   },
+   "id": "p94"
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 0,
+   "x": 0.94,
+   "y": 15.7,
+   "rot": 90,
+   "colors": {
+    "seat": "#d9cdb8"
+   },
+   "id": "p95"
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 0,
+   "x": 2.66,
+   "y": 15.7,
+   "rot": 270,
+   "colors": {
+    "seat": "#d9cdb8"
+   },
+   "id": "p96"
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 0,
+   "x": 0.94,
+   "y": 16.5,
+   "rot": 90,
+   "colors": {
+    "seat": "#d9cdb8"
+   },
+   "id": "p97"
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 0,
+   "x": 2.66,
+   "y": 16.5,
+   "rot": 270,
+   "colors": {
+    "seat": "#d9cdb8"
+   },
+   "id": "p98"
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 0,
+   "x": 0.94,
+   "y": 17.3,
+   "rot": 90,
+   "colors": {
+    "seat": "#d9cdb8"
+   },
+   "id": "p99"
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 0,
+   "x": 2.66,
+   "y": 17.3,
+   "rot": 270,
+   "colors": {
+    "seat": "#d9cdb8"
+   },
+   "id": "p100"
+  },
+  {
+   "type": "pendant-rattan",
+   "storey": 0,
+   "x": 1.8,
+   "y": 16.5,
+   "rot": 0,
+   "drop": 0.3,
+   "id": "p101",
+   "colors": {}
+  },
+  {
+   "type": "bed-double",
+   "storey": 1,
+   "x": 1.48,
+   "y": 9.31,
+   "rot": 0,
+   "id": "p102",
+   "colors": {}
+  },
+  {
+   "type": "side-table",
+   "storey": 1,
+   "x": 0.28,
+   "y": 10.08,
+   "rot": 0,
+   "id": "p103",
+   "colors": {}
+  },
+  {
+   "type": "lamp-table",
+   "storey": 1,
+   "parent": "p103",
+   "x": 0,
+   "y": 0,
+   "rot": 0,
+   "id": "p104",
+   "colors": {}
+  },
+  {
+   "type": "side-table",
+   "storey": 1,
+   "x": 2.68,
+   "y": 10.08,
+   "rot": 0,
+   "id": "p105",
+   "colors": {}
+  },
+  {
+   "type": "lamp-table",
+   "storey": 1,
+   "parent": "p105",
+   "x": 0,
+   "y": 0,
+   "rot": 0,
+   "id": "p106",
+   "colors": {}
+  },
+  {
+   "type": "bathtub",
+   "storey": 1,
+   "x": 1.38,
+   "y": 5.57,
+   "rot": 0,
+   "id": "p107",
+   "colors": {}
+  },
+  {
+   "type": "pendant-cluster",
+   "storey": 1,
+   "x": 1.48,
+   "y": 7.6,
+   "rot": 0,
+   "drop": 0.3,
+   "id": "p108",
+   "colors": {}
+  },
+  {
+   "type": "rug-rect",
+   "storey": 1,
+   "x": 1.48,
+   "y": 8.3,
+   "rot": 0,
+   "id": "p109",
+   "colors": {}
+  },
+  {
+   "type": "bench",
+   "storey": 1,
+   "x": 1.48,
+   "y": 7.93,
+   "rot": 0,
+   "id": "p110",
+   "colors": {}
+  },
+  {
+   "type": "lamp-table",
+   "storey": 1,
+   "parent": "p110",
+   "x": -0.4,
+   "y": 0,
+   "rot": 0,
+   "id": "p111",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 1,
+   "parent": "p110",
+   "x": 0.35,
+   "y": 0,
+   "rot": 0,
+   "id": "p112",
+   "colors": {}
+  },
+  {
+   "type": "cushion",
+   "storey": 1,
+   "parent": "p102",
+   "x": -0.3,
+   "y": 0.6,
+   "rot": 0,
+   "colors": {
+    "cover": "#8a5a44"
+   },
+   "id": "p113"
+  },
+  {
+   "type": "cushion",
+   "storey": 1,
+   "parent": "p102",
+   "x": 0.3,
+   "y": 0.6,
+   "rot": 0,
+   "colors": {
+    "cover": "#8a5a44"
+   },
+   "id": "p114"
+  },
+  {
+   "type": "throw",
+   "storey": 1,
+   "parent": "p102",
+   "x": 0,
+   "y": 0.15,
+   "rot": 0,
+   "colors": {
+    "cover": "#6f8f8a"
+   },
+   "id": "p115"
+  },
+  {
+   "type": "basket",
+   "storey": 1,
+   "x": 0.39,
+   "y": 4.96,
+   "rot": 0,
+   "id": "p116",
+   "colors": {}
+  },
+  {
+   "type": "side-table",
+   "storey": 1,
+   "x": 2.48,
+   "y": 5.77,
+   "rot": 0,
+   "id": "p117",
+   "colors": {}
+  },
+  {
+   "type": "wardrobe",
+   "storey": 1,
+   "x": 3.7,
+   "y": 10.08,
+   "rot": 0,
+   "id": "p118",
+   "colors": {}
+  },
+  {
+   "type": "wardrobe",
+   "storey": 1,
+   "x": 4.98,
+   "y": 10.08,
+   "rot": 0,
+   "id": "p119",
+   "colors": {}
+  },
+  {
+   "type": "bed-double",
+   "storey": 1,
+   "x": 8.66,
+   "y": 7.04,
+   "rot": 270,
+   "id": "p120",
+   "colors": {}
+  },
+  {
+   "type": "pendant-lantern",
+   "storey": 1,
+   "x": 7.44,
+   "y": 7.04,
+   "rot": 0,
+   "drop": 0.3,
+   "id": "p121",
+   "colors": {}
+  },
+  {
+   "type": "curtain",
+   "storey": 1,
+   "x": 6.08,
+   "y": 8.98,
+   "rot": 0,
+   "z": 0,
+   "id": "p122",
+   "colors": {}
+  },
+  {
+   "type": "curtain",
+   "storey": 1,
+   "x": 9.23,
+   "y": 8.98,
+   "rot": 0,
+   "z": 0,
+   "id": "p123",
+   "colors": {}
+  },
+  {
+   "type": "bench",
+   "storey": 1,
+   "x": 7.31,
+   "y": 7.04,
+   "rot": 270,
+   "id": "p124",
+   "colors": {}
+  },
+  {
+   "type": "rug-rect",
+   "storey": 1,
+   "x": 7.46,
+   "y": 7.04,
+   "rot": 90,
+   "colors": {
+    "field": "#d9cdb8",
+    "border": "#8a5a44"
+   },
+   "id": "p125"
+  },
+  {
+   "type": "plant-tall",
+   "storey": 1,
+   "x": 6.1,
+   "y": 8.48,
+   "rot": 0,
+   "id": "p126",
+   "colors": {}
+  },
+  {
+   "type": "cushion",
+   "storey": 1,
+   "parent": "p120",
+   "x": 0,
+   "y": 0.6,
+   "rot": 0,
+   "colors": {
+    "cover": "#d9cdb8"
+   },
+   "id": "p127"
+  },
+  {
+   "type": "throw",
+   "storey": 1,
+   "parent": "p120",
+   "x": 0,
+   "y": -0.6,
+   "rot": 0,
+   "colors": {
+    "cover": "#b9a383"
+   },
+   "id": "p128"
+  },
+  {
+   "type": "desk",
+   "storey": 1,
+   "x": 7.46,
+   "y": 2.94,
+   "rot": 20,
+   "id": "p129",
+   "colors": {}
+  },
+  {
+   "type": "vase-branch",
+   "storey": 1,
+   "parent": "p129",
+   "x": 0.45,
+   "y": 0,
+   "rot": 0,
+   "colors": {
+    "body": "#7a5a3c",
+    "branch": "#b9a23f"
+   },
+   "id": "p130"
+  },
+  {
+   "type": "chair-upholstered",
+   "storey": 1,
+   "x": 8.31,
+   "y": 3.19,
+   "rot": 290,
+   "colors": {
+    "seat": "#d9cdb8"
+   },
+   "id": "p131"
+  },
+  {
+   "type": "sideboard",
+   "storey": 1,
+   "x": 8.94,
+   "y": 2.94,
+   "rot": 270,
+   "id": "p132",
+   "colors": {}
+  },
+  {
+   "type": "bowl",
+   "storey": 1,
+   "parent": "p132",
+   "x": -0.8,
+   "y": 0,
+   "rot": 0,
+   "id": "p133",
+   "colors": {}
+  },
+  {
+   "type": "vase",
+   "storey": 1,
+   "parent": "p132",
+   "x": 0.7,
+   "y": 0,
+   "rot": 0,
+   "colors": {
+    "body": "#d9cdb8"
+   },
+   "id": "p134"
+  },
+  {
+   "type": "wall-shelf",
+   "storey": 1,
+   "x": 9.19,
+   "y": 2.94,
+   "rot": 270,
+   "z": 1.3,
+   "colors": {
+    "shelf": "#f1ece2"
+   },
+   "id": "p135"
+  },
+  {
+   "type": "wall-shelf",
+   "storey": 1,
+   "x": 9.19,
+   "y": 2.94,
+   "rot": 270,
+   "z": 1.75,
+   "colors": {
+    "shelf": "#f1ece2"
+   },
+   "id": "p136"
+  },
+  {
+   "type": "pendant-lantern",
+   "storey": 1,
+   "x": 7.46,
+   "y": 2.94,
+   "rot": 0,
+   "drop": 0.25,
+   "id": "p137",
+   "colors": {}
+  },
+  {
+   "type": "blind-roman",
+   "storey": 1,
+   "x": 7.27,
+   "y": 0.93,
+   "rot": 180,
+   "z": 1.6,
+   "id": "p138",
+   "colors": {}
+  },
+  {
+   "type": "blind-roman",
+   "storey": 1,
+   "x": 8.55,
+   "y": 0.93,
+   "rot": 180,
+   "z": 1.6,
+   "id": "p139",
+   "colors": {}
+  },
+  {
+   "type": "rug-hide",
+   "storey": 1,
+   "x": 7.46,
+   "y": 2.84,
+   "rot": 20,
+   "colors": {
+    "pile": "#3a2a22"
+   },
+   "id": "p140"
+  },
+  {
+   "type": "mirror",
+   "storey": 1,
+   "x": 3.27,
+   "y": 0.94,
+   "rot": 90,
+   "z": 1,
+   "id": "p141",
+   "colors": {}
+  },
+  {
+   "type": "bed-double",
+   "storey": 2,
+   "x": 7.76,
+   "y": 5.77,
+   "rot": 0,
+   "id": "p142",
+   "colors": {}
+  },
+  {
+   "type": "bedside",
+   "storey": 2,
+   "x": 6.56,
+   "y": 6.62,
+   "rot": 0,
+   "id": "p143",
+   "colors": {}
+  },
+  {
+   "type": "rug-rect",
+   "storey": 2,
+   "x": 7.76,
+   "y": 4.41,
+   "rot": 0,
+   "id": "p144",
+   "colors": {}
+  },
+  {
+   "type": "pendant-cluster",
+   "storey": 2,
+   "x": 7.76,
+   "y": 4.71,
+   "rot": 0,
+   "drop": 0.15,
+   "id": "p145",
+   "colors": {}
+  },
+  {
+   "type": "lounge-chair",
+   "storey": 2,
+   "x": 8.96,
+   "y": 2.71,
+   "rot": 200,
+   "id": "p146",
+   "colors": {}
+  }
+ ]
+}
